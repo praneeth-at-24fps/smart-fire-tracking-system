@@ -1,0 +1,10 @@
+# requirements.txt — Smart Fire Tracking System
+# Install with: pip install -r requirements.txt
+
+ultralytics>=8.0.0       # YOLOv5/YOLOv8 model (Ultralytics)
+opencv-python>=4.7.0     # Video capture and frame processing
+pyserial>=3.5            # Serial communication with NodeMCU
+torch>=2.0.0             # PyTorch (deep learning backend)
+torchvision>=0.15.0      # Vision utilities for PyTorch
+numpy>=1.24.0            # Numerical computations
+Pillow>=9.0.0            # Image handling
